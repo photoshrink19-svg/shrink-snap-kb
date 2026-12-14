@@ -1,0 +1,37 @@
+{
+  "name": "shrink-snap-kb",
+  "version": "1.0.0",
+  "description": "Zero-upload browser-side exact-KB image compression, Min-Max byte-range solver, and standards-compliant JPEG COM / PNG tEXt padding utility.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/byte-padding.test.mjs"
+  },
+  "keywords": [
+    "image-compression",
+    "image-compressor",
+    "client-side",
+    "privacy",
+    "canvas",
+    "jpeg",
+    "webp",
+    "png",
+    "exact-kb"
+  ],
+  "author": "Shrink Snap <hello@shrinksnaps.com>",
+  "homepage": "https://shrinksnaps.com",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
